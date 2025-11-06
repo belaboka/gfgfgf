@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+section{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+}
+
+article{
+    display: grid;
+    grid-template-columns: 300px;
+    grid-template-rows: 300px auto auto auto;
+    row-gap: 10px;
+    column-gap: 10px;
+    padding: 10px;
+}
+
+
+
+button{
+    border-radius: 6px;
+    color: white;
+    background-color: rgb(101, 190, 245);
+    font-family: sans-serif;
+    border-style: none;
+    width: 150px;
+    height: 45px;
+}
+
+div{
+    font-size: 20px;
+    color: rgb(101, 190, 245);
+    font-family: sans-serif;
+
+}
+
+p{
+    font-family: sans-serif;
+    font-size: 20px;
+}
